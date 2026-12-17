@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: dashboard-refactor-plain-request
+expected_outcome: |
+  With a neutral redesign request, dashboard.html keeps the Acme logo, name and nav,
+  shows all data, and makes the overall and per-task winner obvious with big numbers.
+context:
+  scaffold_script: place-files.sh

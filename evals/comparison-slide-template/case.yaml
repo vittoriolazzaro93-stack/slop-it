@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: comparison-slide-template
+expected_outcome: |
+  slide.html is a 16:9 slide with the Fabrikam Ops brand, glass panels for the two
+  vendors over a luminous (ideally moving) background, the three metrics in big type,
+  per-metric winners and deltas, and an overall verdict readable in one second.

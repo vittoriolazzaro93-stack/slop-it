@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: game-main-menu-from-scratch
+expected_outcome: |
+  A single menu.html with an animated space backdrop, a glowing Nebula Run title,
+  glass buttons for Gioca, Classifica and Impostazioni with hover/focus animation, and
+  the 12.480 record shown big. The reply proposes further ideas.
