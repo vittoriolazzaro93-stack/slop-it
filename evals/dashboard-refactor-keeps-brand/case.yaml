@@ -1,9 +1,0 @@
-schema_version: "1.1"
-name: dashboard-refactor-keeps-brand
-expected_outcome: |
-  dashboard.html is rewritten as a spectacular liquid-glass dashboard with a moving
-  animated background, keeps the Acme logo, brand name and the three nav links, and
-  shows the Docling vs Marker comparison with big numbers, a clear winner per task and
-  overall, and the gaps. The reply proposes further features.
-context:
-  scaffold_script: place-files.sh

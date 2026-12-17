@@ -25,9 +25,3 @@ Or by hand: copy `SKILL.md` into `~/.claude/skills/slop-it/`.
 
 Then ask for a "wow effect", "effetto wow", "make it pop", "liquid glass", or invoke it
 directly with `/slop-it`.
-
-## Contents
-
-- `SKILL.md` — the skill.
-- `evals/` — test cases (prompt, expected outcome, graders) in the `claude plugin eval`
-  layout. Not needed to use the skill.
