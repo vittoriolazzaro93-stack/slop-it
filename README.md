@@ -11,12 +11,17 @@ posters, greeting cards, images and anything else visual.
 
 ## Install
 
-Copy the skill folder into your Claude skills directory:
+With the [skills](https://skills.sh) CLI:
 
 ```bash
-mkdir -p ~/.claude/skills/slop-it
-cp SKILL.md ~/.claude/skills/slop-it/
+# for every project (user-level)
+npx skills add vittoriolazzaro93-stack/slop-it -g
+
+# only for the current project
+npx skills add vittoriolazzaro93-stack/slop-it
 ```
+
+Or by hand: copy `SKILL.md` into `~/.claude/skills/slop-it/`.
 
 Then ask for a "wow effect", "effetto wow", "make it pop", "liquid glass", or invoke it
 directly with `/slop-it`.
